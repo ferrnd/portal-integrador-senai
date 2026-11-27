@@ -35,7 +35,7 @@ export const portais = [
     Icon: BookOpen,
     cor: "#2563eb",
     foto: "/fotos/portugues.webp",
-    href: "#",
+    href: "https://portal-lingua-portuguesa.vercel.app/",
   },
   {
     grupo: 5,
