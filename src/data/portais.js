@@ -8,7 +8,7 @@ export const portais = [
     Icon: Globe,
     cor: "#16a34a",
     foto: "/fotos/geografia.webp",
-    href: "#",
+    href: "https://geogoats-frontend.vercel.app/",
   },
   {
     grupo: 2,
