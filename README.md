@@ -127,12 +127,13 @@ src/
 │   └── Footer.jsx             # Rodapé
 │   (cada componente tem seu próprio arquivo .module.css)
 └── data/
-    └── portais.js             # Dados dos portais e dos recursos
+    └── portais.js             # Dados dos cinco portais (nome, cor, foto e link)
 public/
 ├── fotos/                     # Fotos dos cards (uma por disciplina)
 ├── marca-integrador.png       # Marca listrada usada no cabeçalho
 ├── mosaico-disciplinas.webp   # Imagem das disciplinas na seção Sobre
-└── senai-logo.webp            # Logo do SENAI
+├── senai-logo.webp            # Logo do SENAI
+└── textura.png                # Textura de traços diagonais do fundo
 docs/                          # Capturas de tela usadas neste README
 ```
 
