@@ -24,9 +24,9 @@ export const portais = [
     materia: "História",
     descricao: "Brasil e mundo, das civilizações antigas até hoje.",
     Icon: Landmark,
-    cor: "#b45309",
+    cor: "#4a7488",
     foto: "/fotos/historia.webp",
-    href: "#",
+    href: "https://front-end-historia.vercel.app/",
   },
   {
     grupo: 4,
