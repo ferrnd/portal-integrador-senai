@@ -17,7 +17,7 @@ export const portais = [
     Icon: Dna,
     cor: "#65a30d",
     foto: "/fotos/biologia.webp",
-    href: "#",
+    href: "https://bioverse-frontend.vercel.app/",
   },
   {
     grupo: 3,
@@ -44,6 +44,6 @@ export const portais = [
     Icon: Lightbulb,
     cor: "#7c3aed",
     foto: "/fotos/filosofia.webp",
-    href: "#",
+    href: "https://filodevs.vercel.app/",
   },
 ];
