@@ -1,0 +1,44 @@
+.pagina {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 80px 16px;
+  text-align: center;
+}
+
+.codigo {
+  font-size: clamp(96px, 20vw, 160px);
+  font-weight: 800;
+  font-style: italic;
+  line-height: 1;
+  color: var(--senai);
+}
+
+.titulo {
+  font-size: clamp(24px, 4vw, 36px);
+  font-weight: 700;
+}
+
+.texto {
+  max-width: 420px;
+  color: var(--texto-suave);
+  line-height: 1.6;
+}
+
+.botao {
+  margin-top: 8px;
+  padding: 12px 28px;
+  border-radius: 8px;
+  background: var(--senai);
+  color: var(--branco);
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.botao:hover,
+.botao:focus-visible {
+  background: var(--senai-escuro);
+}

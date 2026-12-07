@@ -37,10 +37,10 @@ export default function Footer() {
           <h4>Navegação</h4>
           <ul>
             <li>
-              <a href="#portais">Portais</a>
+              <a href="/#portais">Portais</a>
             </li>
             <li>
-              <a href="#sobre">Sobre o projeto</a>
+              <a href="/#sobre">Sobre o projeto</a>
             </li>
           </ul>
         </div>
